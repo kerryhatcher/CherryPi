@@ -59,6 +59,8 @@ cargo build -p cherrypi --no-default-features   # cherrypi without Servo; render
 ```
 
 The User-Agent comes from `user_agent` under `[agent]` in the config.
+Rendering fetches only HTTP and HTTPS URLs, and blocks localhost and private
+network addresses by default. A failed main-document load returns an error.
 
 ## Status Bar Plugins
 

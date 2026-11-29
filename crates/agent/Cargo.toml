@@ -18,7 +18,7 @@ serde.workspace = true
 serde_json.workspace = true
 reqwest.workspace = true
 encoding_rs = "0.8"
-cherrypi-fetch = { version = "0.1", default-features = false, optional = true }
+cherrypi-fetch = { version = "0.2", default-features = false, optional = true }
 url = "2"
 thiserror.workspace = true
 anyhow.workspace = true

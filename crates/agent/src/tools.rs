@@ -129,6 +129,7 @@ impl BuiltinTools {
         #[cfg(feature = "render")]
         if let Err(e) = cherrypi_fetch::configure(cherrypi_fetch::RendererConfig {
             user_agent: web::user_agent().to_string(),
+            ..Default::default()
         }) {
             warn!("Page renderer keeps its earlier settings: {}", e);
         }
@@ -880,7 +881,7 @@ impl ToolHandler for WebFetchTool {
     fn definition(&self) -> Tool {
         Tool {
             name: "web_fetch".into(),
-            description: "Fetch a http(s) URL and return its text content. By default the raw HTML is reduced to plain text. Set render to true for JavaScript-heavy pages (single-page apps), which are rendered in a browser engine first. Rendering is slower.".into(),
+            description: "Fetch an HTTP or HTTPS URL and return its text content. By default the raw HTML is reduced to plain text. Set render to true for JavaScript-heavy pages (single-page apps), which are rendered in a browser engine first. Rendering is slower, blocks localhost and private network addresses, and returns an error if the main document fails to load.".into(),
             parameters: serde_json::json!({
                 "type": "object",
                 "properties": {
