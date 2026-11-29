@@ -786,9 +786,9 @@ dependencies = [
 
 [[package]]
 name = "cherrypi-fetch"
-version = "0.2.0"
+version = "0.2.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e8f26632abf4fd8383c98e24602e523c30f1dd55839bc2d29784b0b493d7e21d"
+checksum = "90a98dabf55875e371b7721241879065b709b64bc6be7b726a69f1f369d50e80"
 dependencies = [
  "base64 0.22.1",
  "content-security-policy",
